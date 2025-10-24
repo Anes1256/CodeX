@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CodeX</title>
+
+  <!-- Font za cyber vibe -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="logo">CodeX</div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="hero fade-up">
+      <p class="hero-sub">
+       CodeX is the name of a developer. His identity is hidden for now. CodeX has developed one application so far, but he is planning to build more applications in the future.
+      </p>
+
+      <h2 class="apps-title">CodeX applications</h2>
+
+      <div class="app-card">
+        <img src="logo1.png" alt="MailMind app preview" width="400" height="350" class="app-image">
+      </div>
+
+      <div class="contact-wrap">
+        <button id="contactBtn" class="btn-contact" aria-haspopup="dialog" aria-controls="contactModal">
+          Contact
+        </button>
+      </div>
+    </section>
+
+    <!-- filler sections to demo scroll animations -->
+    <section class="info fade-up">
+      <h3>About</h3>
+      <p>This page is just for contact and for those who want to know more.</p>
+    </section>
+
+    <section class="footer-space">
+      <p>&copy; <span id="year"></span> CodeX</p>
+    </section>
+  </main>
+
+  <!-- Modal -->
+  <div id="contactModal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-box" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Zatvori modal">&times;</button>
+      <div class="modal-content">
+        <p id="modalTitle" class="modal-email">
+          <a href="mailto:codexhelpteam@gmail.com">codexhelpteam@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
